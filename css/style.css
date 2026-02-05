@@ -1,0 +1,96 @@
+
+body
+{
+	margin: 0px;
+	padding: 0px;
+}
+
+h1 {
+    font-size: 75px;
+    color: blue;
+}
+
+h2 {
+	font-size: 50px;
+	color: blue;
+
+    
+}
+
+p {
+	font-size: 24px;
+	color: darkred;
+
+}
+
+@media screen and (max-width: 1024px) {
+	h1 {
+		font-size: 72px;
+		color: blue;
+	}
+	h2 {
+		font-size: 47px;
+		color: blue;
+
+	}
+	p {
+		font-size: 20px;
+		color: darkred;
+	}
+}
+@media screen and (max-width: 768px) {
+	h1 {
+		font-size: 50px;
+		color: blue;
+	}
+	h2 {
+		font-size: 38px;
+		color: blue;
+	}
+	p {
+		font-size: 14px;
+		color: darkred;
+	}
+}
+@media screen and (max-width: 600px) {
+	h1 {
+		font-size: 40px;
+		color: blue;
+	}
+	h2 {
+		font-size: 32px;
+		color: blue;
+	}
+	p {
+		font-size: 10px;
+		color: darkred;
+	}
+}
+@media screen and (max-width: 480px) {
+	h1 {
+		font-size: 32px;
+		color: blue;
+	}
+	h2 {
+		font-size: 24px;
+		color: blue;
+	}
+	p {
+		font-size: 8px;
+		color: darkred;
+	}
+}
+@media screen and (max-width: 320px) {
+	h1 {
+		font-size: 24px;
+		color: blue;
+	}
+	h2 {
+		font-size: 14;
+		color: blue;
+	}
+	p {
+		font-size: 5px;
+		color: darkred;
+	}
+}
